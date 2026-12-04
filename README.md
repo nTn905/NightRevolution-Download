@@ -4,7 +4,7 @@
 
 Мод с персональными предметами друзей для **Minecraft 1.21.1** (NeoForge).
 
-**[⬇ Скачать последнюю версию](https://github.com/nTn905/NightRevolution-Download/releases/latest/download/NightRevolution.jar)** · [все версии](https://github.com/nTn905/NightRevolution-Download/releases)
+**[⬇ Скачать последнюю версию](https://github.com/nTn905/NightRevolution-Download/releases/latest/download/NightRevolution.jar)** · [все версии](https://github.com/nTn905/NightRevolution-Download/releases) · **[🗺 Дорожная карта](ROADMAP.md)**
 
 ## Установка
 
